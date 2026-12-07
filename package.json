@@ -1,0 +1,12 @@
+{
+  "name": "awaaz-voice-first-service-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A multilingual voice-first service intake hackathon prototype",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}
